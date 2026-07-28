@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Agência Secreta</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+<div class="caixa">
+
+
+<h1>🕵️ AGÊNCIA SECRETA</h1>
+
+<p>
+Bem-vinda, agente.
+</p>
+
+
+<p>
+Digite seu código de identificação:
+</p>
+
+
+<input type="password" id="senha" placeholder="Código secreto">
+
+
+<br>
+
+
+<button onclick="entrar()">
+ENTRAR
+</button>
+
+
+<p id="mensagem"></p>
+
+
+<div id="missao" style="display:none;">
+
+
+<h2>🔓 ACESSO AUTORIZADO</h2>
+
+
+<p>
+Muito bem-vinda, Espiã Rafa.
+</p>
+
+
+<p>
+Temos uma missão para você...
+</p>
+
+
+<h3>
+📍 PRIMEIRA PISTA:
+</h3>
+
+
+<p>
+"Não sou uma balança, mas preciso de equilíbrio.
+Não sou um elevador, mas subo e desço.
+Não sou uma máquina do tempo, mas posso levar você de volta à infância.
+Encontre o local onde o movimento revela a próxima pista."
+</p>
+
+
+
+<p class="aviso">
+
+⚠️ AVISO DA AGÊNCIA ⚠️
+<br><br>
+
+Este arquivo será destruído automaticamente após a leitura.
+<br>
+
+A Agência não confirma nem nega a existência desta missão.
+
+<br><br>
+
+Caso algo dê errado durante esta operação,
+a Agência Secreta nega qualquer envolvimento,
+conhecimento ou relação com os acontecimentos.
+
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+<script>
+
+function entrar(){
+
+
+let senha =
+document.getElementById("senha").value;
+
+
+
+if(senha === "RAFA007"){
+
+
+document.getElementById("missao").style.display="block";
+
+
+document.getElementById("mensagem").innerHTML=
+"✅ Código aceito. Carregando missão...";
+
+
+}
+
+
+else{
+
+
+document.getElementById("mensagem").innerHTML=
+"❌ Código incorreto. Tente novamente.";
+
+
+}
+
+
+}
+
+
+</script>
+
+<a href="missao1.html">Próxima pista</a>
+
+
+</body>
+
+</html>
+
